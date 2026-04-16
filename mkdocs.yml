@@ -1,9 +1,9 @@
 site_name: Claude Code Skills & Agent Plugins
-site_url: https://alirezarezvani.github.io/claude-skills/
+site_url: https://johnsabert.github.io/claude-skills/
 site_description: "235 production-ready skills, 28 agents, 3 personas, and an orchestration protocol for 12 AI coding tools. Reusable expertise for engineering, product, marketing, compliance, and more."
 site_author: Alireza Rezvani
-repo_url: https://github.com/alirezarezvani/claude-skills
-repo_name: alirezarezvani/claude-skills
+repo_url: https://github.com/johnsabert/claude_ai_pm
+repo_name: johnsabert/claude_ai_pm
 edit_uri: edit/main/docs/
 copyright: "Built by Alireza Rezvani"
 
@@ -59,13 +59,13 @@ plugins:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/alirezarezvani/claude-skills
+      link: https://github.com/johnsabert/claude_ai_pm
       name: GitHub
     - icon: fontawesome/brands/x-twitter
       link: https://twitter.com/nginitycloud
       name: Twitter
     - icon: fontawesome/brands/medium
-      link: https://alirezarezvani.medium.com
+      link: https://johnsabert.medium.com
       name: Medium
   generator: false
 

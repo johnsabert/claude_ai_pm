@@ -31,7 +31,7 @@ agents:
 
 ### Codex CLI
 ```bash
-npx agent-skills-cli add alirezarezvani/claude-skills/ra-qm-team
+npx agent-skills-cli add johnsabert/claude_ai_pm/ra-qm-team
 ```
 
 ## Skills Overview

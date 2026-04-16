@@ -7,7 +7,7 @@ description: "Track technical changes with structured records, a state machine, 
 
 <div class="page-meta" markdown>
 <span class="meta-badge">:material-console: Slash Command</span>
-<span class="meta-badge">:material-github: <a href="https://github.com/alirezarezvani/claude-skills/tree/main/commands/tc.md">Source</a></span>
+<span class="meta-badge">:material-github: <a href="https://github.com/johnsabert/claude_ai_pm/tree/main/commands/tc.md">Source</a></span>
 </div>
 
 
