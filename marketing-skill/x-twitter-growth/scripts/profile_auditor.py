@@ -225,7 +225,7 @@ def main():
         formatter_class=argparse.RawDescriptionHelpFormatter,
         epilog="""
 Examples:
-  %(prog)s --handle @rezarezvani --bio "CTO building AI products" --followers 5000
+  %(prog)s --handle @johnsabert --bio "CTO building AI products" --followers 5000
   %(prog)s --bio "Entrepreneur | Dreamer | Hustle" --followers 200 --posts-per-week 3
   %(prog)s --handle @example --followers 50000 --posts-per-week 21 --reply-ratio 0.4 --json
         """)

@@ -3,7 +3,7 @@
   "description": "Use when managing prompts in production at scale: versioning prompts, running A/B tests on prompts, building prompt registries, preventing prompt regressions, or creating eval pipelines for production",
   "version": "2.2.0",
   "author": {
-    "name": "Alireza Rezvani",
+    "name": "John Sabert",
     "url": "https://johnsabert.com"
   },
   "homepage": "https://github.com/johnsabert/claude_ai_pm/tree/main/engineering/prompt-governance",

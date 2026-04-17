@@ -3,7 +3,7 @@
   "displayName": "AgentHub",
   "version": "2.1.2",
   "description": "Multi-agent collaboration — spawn N parallel agents that compete on code, content, research, or strategy tasks. Evaluate by metric or LLM judge, merge the winner.",
-  "author": "Alireza Rezvani",
+  "author": "John Sabert",
   "license": "MIT",
   "platforms": ["claude-code", "openclaw", "codex"],
   "category": "engineering",

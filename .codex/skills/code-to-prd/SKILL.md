@@ -3,7 +3,7 @@ Name: code-to-prd
 Tier: STANDARD
 Category: product
 Dependencies: none
-Author: Alireza Rezvani
+Author: John Sabert
 Version: 2.1.2
 name: code-to-prd
 description: |

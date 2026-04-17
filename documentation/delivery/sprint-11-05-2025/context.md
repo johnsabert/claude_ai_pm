@@ -204,7 +204,7 @@ Agent integration provides a workflow orchestration layer where specialized agen
 - **GitHub Milestone:** [Skill-Agent Integration v1.0](https://github.com/johnsabert/claude_ai_pm/milestone/1)
 - **Project Board:** [Project #9: @claude-code-skills](https://github.com/users/johnsabert/projects/9)
 - **GitHub Issues:** #8, #9, #11, #12, #13, #14, #15, #16
-- **Factory Reference:** `/Users/rezarezvani/projects/claude-code-skills-factory`
+- **Factory Reference:** `/Users/johnsabert/projects/claude-code-skills-factory`
 
 ---
 

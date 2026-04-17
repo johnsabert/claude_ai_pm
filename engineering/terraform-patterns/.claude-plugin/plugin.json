@@ -3,7 +3,7 @@
   "description": "Terraform infrastructure-as-code agent skill and plugin for module design patterns, state management strategies, provider configuration, security hardening, and CI/CD plan/apply workflows. Covers mono-repo vs multi-repo, workspaces, policy-as-code, and drift detection.",
   "version": "2.1.2",
   "author": {
-    "name": "Alireza Rezvani",
+    "name": "John Sabert",
     "url": "https://johnsabert.com"
   },
   "homepage": "https://github.com/johnsabert/claude_ai_pm/tree/main/engineering/terraform-patterns",

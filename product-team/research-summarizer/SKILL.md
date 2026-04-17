@@ -4,7 +4,7 @@ description: "Structured research summarization agent skill for non-dev users. H
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: John Sabert
   category: product
   updated: 2026-03-16
 ---

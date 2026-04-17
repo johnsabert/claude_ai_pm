@@ -374,4 +374,4 @@ MIT — see [LICENSE](LICENSE) for details.
 
 ---
 
-**Built by [Alireza Rezvani](https://johnsabert.com)** · [Medium](https://johnsabert.medium.com) · [Twitter](https://twitter.com/nginitycloud)
+**Built by [John Sabert](https://johnsabert.com)** · [Medium](https://johnsabert.medium.com) · [Twitter](https://twitter.com/johnsabert)

@@ -4,7 +4,7 @@ description: "Central router for the marketing skill ecosystem. Use when unsure 
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: John Sabert
   category: marketing
   updated: 2026-03-06
 ---

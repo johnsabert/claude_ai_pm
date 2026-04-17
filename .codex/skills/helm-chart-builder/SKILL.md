@@ -4,7 +4,7 @@ description: "Helm chart development agent skill and plugin for Claude Code, Cod
 license: MIT
 metadata:
   version: 1.0.0
-  author: Alireza Rezvani
+  author: John Sabert
   category: engineering
   updated: 2026-03-15
 ---

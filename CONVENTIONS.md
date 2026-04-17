@@ -93,7 +93,7 @@ If your skill includes a `.claude-plugin/plugin.json`, use this **exact schema**
   "description": "One-line description matching SKILL.md",
   "version": "2.1.2",
   "author": {
-    "name": "Alireza Rezvani",
+    "name": "John Sabert",
     "url": "https://johnsabert.com"
   },
   "homepage": "https://github.com/johnsabert/claude_ai_pm/tree/main/<domain>/<skill>",

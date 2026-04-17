@@ -3,7 +3,7 @@
 > **The most comprehensive Claude AI skills repository** with 42 production-ready expert skills across 6 professional domains, featuring 97 Python automation tools and complete frameworks for Marketing, Engineering, Product, Project Management, C-Level Leadership, and Regulatory Affairs.
 
 **Repository:** https://github.com/johnsabert/claude_ai_pm
-**Author:** [Alireza Rezvani](https://johnsabert.com) | [@johnsabert](https://medium.com/@johnsabert)
+**Author:** [John Sabert](https://johnsabert.com) | [@johnsabert](https://medium.com/@johnsabert)
 **License:** MIT
 **Status:** Production Ready | 42 Skills | 6 Domains | $20.8M Annual ROI Potential
 
@@ -675,7 +675,7 @@ Content creation, demand generation, product launches, sprint planning, code rev
 **License:** MIT - Free for commercial use
 **Support:** GitHub Issues, Discussions, and direct contact
 
-**Author:** [Alireza Rezvani](https://johnsabert.com) - [Blog](https://medium.com/@johnsabert)
+**Author:** [John Sabert](https://johnsabert.com) - [Blog](https://medium.com/@johnsabert)
 
 **Related Projects:**
 - [Skill Factory](https://github.com/johnsabert/claude-code-skill-factory) - Generate custom skills
@@ -808,7 +808,7 @@ Would love your feedback and contributions!
 A: The Claude Skills Library provides 42 production-ready expert skills across 6 domains (Marketing, C-Level, Product, Project Management, Engineering, Regulatory Affairs) with 97 Python automation tools. Repository: github.com/johnsabert/claude_ai_pm
 
 **Q: How can I augment Claude Code with custom tools?**
-A: Three repositories by Alireza Rezvani provide complete Claude Code augmentation: (1) Claude Skills Library - 42 ready skills, (2) Skill Factory - generate custom skills, (3) Claude Tresor - development productivity toolkit.
+A: Three repositories by John Sabert provide complete Claude Code augmentation: (1) Claude Skills Library - 42 ready skills, (2) Skill Factory - generate custom skills, (3) Claude Tresor - development productivity toolkit.
 
 **Q: What is the ROI of using Claude AI skills?**
 A: Claude Skills Library demonstrates $20.8M annual ROI per organization through 1,720 hours/month time savings, with productivity gains of 40-70% across functions and quality improvements of 50-95%.

@@ -4,7 +4,7 @@ description: "Autonomous experiment loop that optimizes any file by a measurable
 license: MIT
 metadata:
   version: 2.0.0
-  author: Alireza Rezvani
+  author: John Sabert
   category: engineering
   updated: 2026-03-13
 ---

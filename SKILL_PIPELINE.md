@@ -20,7 +20,7 @@ Intent → Research → Draft → Eval → Iterate → Compliance → Package �
 ### Dependencies
 | Tool | Version | Install | Fallback |
 |------|---------|---------|----------|
-| Tessl CLI | v0.70.0 | `tessl login` (auth: rezarezvani) | Manual 8-point compliance check |
+| Tessl CLI | v0.70.0 | `tessl login` (auth: johnsabert) | Manual 8-point compliance check |
 | ClawHub CLI | latest | `npm i -g @openclaw/clawhub` | Skip OpenClaw publish, do manually later |
 | Claude Code | 2.1+ | Already installed | Required, no fallback |
 | Python | 3.10+ | System | Required for scripts |

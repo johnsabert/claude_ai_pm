@@ -3,7 +3,7 @@
   "description": "Autonomous experiment loop that optimizes any file by a measurable metric. 5 slash commands, 8 evaluators, configurable loop intervals (10min to monthly).",
   "version": "2.1.2",
   "author": {
-    "name": "Alireza Rezvani",
+    "name": "John Sabert",
     "url": "https://johnsabert.com"
   },
   "homepage": "https://github.com/johnsabert/claude_ai_pm/tree/main/engineering/autoresearch-agent",
